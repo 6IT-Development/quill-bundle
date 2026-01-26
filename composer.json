@@ -1,12 +1,12 @@
 {
-  "name": "pimcore/quill-bundle",
+  "name": "six-it/quill-bundle",
   "license": "GPL-3.0+",
   "type": "pimcore-bundle",
   "config": {
     "discard-changes": true,
     "sort-packages": true,
     "preferred-install": {
-      "pimcore/pimcore": "source",
+      "six-it/pimcore": "source",
       "*": "dist"
     },
     "allow-plugins": {
@@ -14,10 +14,16 @@
     }
   },
   "prefer-stable": true,
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/6IT-Development/pimcore-source"
+    }
+  ],
   "minimum-stability": "dev",
   "require": {
     "php": "~8.1.0 || ~8.2.0 || ~8.3.0",
-    "pimcore/pimcore": "^11.0"
+    "six-it/pimcore-source": "^1.0"
   },
   "require-dev": {
     "roave/security-advisories": "dev-latest",
