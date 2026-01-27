@@ -1,6 +1,7 @@
 {
   "name": "six-it/quill-bundle",
-  "license": "GPL-3.0+",
+  "description": "6IT Quill Bundle",
+  "license": "GPL-3.0-or-later",
   "type": "pimcore-bundle",
   "config": {
     "discard-changes": true,
