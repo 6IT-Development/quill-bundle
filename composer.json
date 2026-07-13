@@ -16,14 +16,14 @@
   "prefer-stable": true,
   "minimum-stability": "dev",
   "require": {
-    "php": "~8.1.0 || ~8.2.0 || ~8.3.0",
-    "pimcore/pimcore": "^11.0"
+    "php": "~8.4.0",
+    "six-it/pimcore-source": "2.0"
   },
   "require-dev": {
     "roave/security-advisories": "dev-latest",
     "phpstan/phpstan": "^1.10.5",
     "phpstan/phpstan-symfony": "^1.2.20",
-    "phpunit/phpunit": "10.2.7",
+    "phpunit/phpunit": "^10.5",
     "nyholm/psr7": "^1"
   },
   "autoload": {
