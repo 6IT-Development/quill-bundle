@@ -17,7 +17,7 @@
   "minimum-stability": "dev",
   "require": {
     "php": "~8.4.0",
-    "six-it/pimcore-source": "2.0"
+    "six-it/pimcore-source": "^2.0"
   },
   "require-dev": {
     "roave/security-advisories": "dev-latest",
