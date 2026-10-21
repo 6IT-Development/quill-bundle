@@ -1,12 +1,13 @@
 {
-  "name": "pimcore/quill-bundle",
-  "license": "GPL-3.0+",
+  "name": "six-it/quill-bundle",
+  "description": "6IT Quill Bundle",
+  "license": "GPL-3.0-or-later",
   "type": "pimcore-bundle",
   "config": {
     "discard-changes": true,
     "sort-packages": true,
     "preferred-install": {
-      "pimcore/pimcore": "source",
+      "six-it/pimcore": "source",
       "*": "dist"
     },
     "allow-plugins": {
