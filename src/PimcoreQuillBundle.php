@@ -28,6 +28,11 @@ class PimcoreQuillBundle extends AbstractPimcoreBundle implements PimcoreBundleA
         return dirname(__DIR__);
     }
 
+    public function getComposerPackageName(): string
+    {
+        return 'six-it/quill-bundle';
+    }
+
     public function getJsPaths(): array
     {
         return [
